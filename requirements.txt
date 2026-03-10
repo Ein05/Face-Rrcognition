@@ -1,0 +1,12 @@
+Flask
+kafka
+numpy
+onnxruntime_gpu
+opencv_contrib_python
+opencv_python
+opencv_python_headless
+pandas
+Requests
+scikit-image
+networkx
+torch
